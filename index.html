@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NewsHub</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="theme-toggle" id="themeToggle">
+      <span id="themeIcon">🌙</span>
+    </div>
+    <div class="container">
+      <div class="header">
+        <h1>NewsHub</h1>
+        <p>Stay informed with the latest news from the world</p>
+      </div>
+      <div class="search-categories">
+        <input type="text" class="search-box" placeholder="Search news..." />
+        <div class="categories">
+          <button class="category-btn active" data-category="general">
+            General
+          </button>
+          <button class="category-btn" data-category="business">
+            Business
+          </button>
+          <button class="category-btn" data-category="entertainment">
+            Entertainment
+          </button>
+          <button class="category-btn" data-category="health">Health</button>
+          <button class="category-btn" data-category="science">Science</button>
+          <button class="category-btn" data-category="sports">Sports</button>
+          <button class="category-btn" data-category="technology">
+            Technology
+          </button>
+        </div>
+      </div>
+      <div class="news-grid" id="newsGrid"></div>
+      <div class="loading" id="loading" style="display: none">
+        Loading news...
+      </div>
+      <div class="error" id="error" style="display: none"></div>
+      <div class="end-message" id="endMessage" style="display: none">
+        You've reached the end!
+      </div>
+    </div>
+    <footer class="footer">
+      <div class="footer-container">
+        <div class="footer-section footer-about">
+          <h2 class="footer-logo">📰 NewsHub</h2>
+          <p>
+            Stay informed with the latest news from around the world. Discover
+            stories that matter to you.
+          </p>
+        </div>
+
+        <div class="footer-section">
+          <h3>Quick Links</h3>
+          <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#newsGrid">Latest News</a></li>
+            <li><a href="#newsGrid">Top Stories</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-section">
+          <h3>Categories</h3>
+          <ul>
+            <li>
+              <a href="#newsGrid" data-footer-category="business">Business</a>
+            </li>
+            <li>
+              <a href="#newsGrid" data-footer-category="technology"
+                >Technology</a
+              >
+            </li>
+            <li>
+              <a href="#newsGrid" data-footer-category="sports">Sports</a>
+            </li>
+            <li>
+              <a href="#newsGrid" data-footer-category="entertainment"
+                >Entertainment</a
+              >
+            </li>
+          </ul>
+        </div>
+
+        <div class="footer-section footer-social">
+          <h3>Follow Us</h3>
+          <p>Stay connected and never miss an update.</p>
+          <div class="social-links">
+            <a
+              href="https://www.facebook.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Facebook"
+              >Facebook</a
+            >
+            <a
+              href="https://www.instagram.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Instagram"
+              >Instagram</a
+            >
+            <a
+              href="https://www.linkedin.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="LinkedIn"
+              >LinkedIn</a
+            >
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>
+          &copy; <span id="footerYear"></span> NewsHub. All rights reserved.
+        </p>
+      </div>
+    </footer>
+    <script src="config.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
